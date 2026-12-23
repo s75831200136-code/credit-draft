@@ -18,16 +18,16 @@ button{font:700 16px "Microsoft JhengHei",sans-serif;padding:9px 18px;border-rad
 @media(max-width:820px){.g,.cards{grid-template-columns:1fr 1fr}.cr,.ops{grid-template-columns:1fr}section{padding:14px}.it table{min-width:680px}}
 @media print{header,nav,#top,#steps,#foot,.np{display:none!important}body{background:#fff}main,section,.doc{padding:0;border:0;max-width:none}th{background:#eee;color:#000}tr{break-inside:avoid}}
 </style></head><body>
-<header><h1>授信初稿產出<small>試用版 <span id="ver"></span></small></h1><p id="meta"></p></header><nav id="nav"></nav>
+<header><h1>授信初稿產出<small>試用版 <span id="ver"></span></small></h1><p id="meta"></p><p style="margin-top:10px"><b>【目前：個人房貸版】</b>　<a href="corp.html" style="color:#f0d78c;font-weight:700">切換到企業版</a></p></header><nav id="nav"></nav>
 <main><div id="top"><div id="alert"></div><div id="due"></div><p class="note">輸入一次，產出徵信報告與簽案初稿。<b>目前只用虛構案例</b>，不要填姓名、身分證字號或電話。填寫內容只留在這支裝置，不會上傳，關閉分頁後清除。查詢時會向本網站讀取資料檔，網站主機看得到讀了哪個檔案，但看不到您填的地址或金額。本頁為個人試用工具，與任何銀行無關。</p><button id="demo">載入虛構案例</button><button class="b" id="clear">清除重填</button><p></p></div>
 <div id="steps"></div>
 <section id="out"><h2 class="np">初稿</h2><p id="stale" class="msg red np" hidden>輸入已改過，以下初稿已過期，請重新產出。</p><div class="np" id="tabs"><button data-p="p1">徵信報告初稿</button><button class="b" data-p="p2">簽案初稿</button></div><p id="tip" class="msg np" role="status"></p><button id="make2" class="np">現在產出</button>
 <div id="p1" class="doc" contenteditable="true" spellcheck="false" hidden></div><div id="p2" class="doc" contenteditable="true" spellcheck="false" hidden></div>
 <div class="np" id="acts" hidden><button id="copy">複製</button><button id="doc">下載 Word 可開的檔案</button><button class="b" id="print">列印</button><span id="msg" class="ok" role="status"></span></div></section>
 <section id="foot"><details open><summary>資料日期與更新</summary><div class="tw" id="src"></div></details><p id="test"></p><p class="note">「查無」只表示檔案中沒有，不代表沒有風險或公司歇業。土地增值稅為概算，以稅捐機關核定為準。試算結果僅供參考，實際額度與條件依銀行授信審核為準。</p>
-<p class="note">資料來源：臺中市政府地政局 [2026] [115年臺中市公告土地現值及公告地價]、財政部財政資訊中心 [2026] [全國營業(稅籍)登記資料集]、內政部 [2026] [不動產成交案件實際資訊]、環境部 [2026] [土壤及地下水污染場址基本資料]、臺中市政府民政局 [2025] [臺中市門牌坐標資料]、臺中市政府都市發展局 [2025] [臺中市都市計畫圖] 與 [2026] [臺中市土壤液化潛勢圖]、內政部國土管理署 [2023] [非都市土地使用分區圖]、經濟部地質調查及礦業管理中心 [地質敏感區範圍圖]、行政院主計總處 [2026] [消費者物價總指數－稅務專用]，經本工具整理。地質敏感區圖僅供規劃參考，以公告為準。此開放資料依政府資料開放授權條款（Open Government Data License）進行公眾釋出，使用者於遵守本條款各項規定之前提下，得利用之。條款：https://data.gov.tw/license 。以上機關未推薦或認可本工具。</p></section></main>
+<p class="note">資料來源：臺中市政府地政局 [2026] [115年臺中市公告土地現值及公告地價] 與 [宗地中心點]、財政部財政資訊中心 [2026] [全國營業(稅籍)登記資料集]、內政部 [2026] [不動產成交案件實際資訊]、環境部 [2026] [土壤及地下水污染場址基本資料]、臺中市政府民政局 [2025] [臺中市門牌坐標資料]、臺中市政府都市發展局 [2025] [臺中市都市計畫圖] 與 [2026] [臺中市土壤液化潛勢圖]、內政部國土管理署 [2023] [非都市土地使用分區圖]、經濟部地質調查及礦業管理中心 [地質敏感區範圍圖]、行政院主計總處 [2026] [消費者物價總指數－稅務專用]，經本工具整理。地質敏感區圖僅供規劃參考，以公告為準。此開放資料依政府資料開放授權條款（Open Government Data License）進行公眾釋出，使用者於遵守本條款各項規定之前提下，得利用之。條款：https://data.gov.tw/license 。以上機關未推薦或認可本工具。</p></section></main>
 <datalist id="l-sec"></datalist><datalist id="l-road"></datalist>
-<script>var LAND={},TAX={},SITES=null,META=null,SECTIONS=null,CPI=null,GEO=null,GEOA={};</script><script src="data/index.js"></script><script src="js/cpi.js"></script><script src="js/calc.js"></script><script src="js/drafts.js"></script>
+<script>var LAND={},TAX={},SITES=null,META=null,SECTIONS=null,CPI=null,GEO=null,LOTA=[],GEOA={};</script><script src="data/index.js"></script><script src="js/cpi.js"></script><script src="js/calc.js"></script><script src="js/drafts.js"></script>
 <script src="js/params.js"></script><script src="js/core.js"></script><script src="js/deals.js"></script><script src="js/app.js"></script>
 <script>
 /* 在 LINE 內建瀏覽器可以查詢，但下載 Word 可能沒反應，所以提示改用預設瀏覽器 */
